@@ -1,0 +1,1 @@
+BTC/USD on Friday, December 18, 2026: $46,800 — after a roughly 4% one-day drop to about $45,450 driven mostly by long liquidations, positioning is washed out enough for a relief bounce toward the $47,474 resistance zone rather than a fresh leg down.
