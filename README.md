@@ -1,3 +1,9 @@
+![make.fun](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c.svg)
+![rank](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/komo5805580-max/makefun-bitcoin-next-friday/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/komo5805580-max/makefun-bitcoin-next-friday/reward.svg)
+
+Bounty: https://make.fun/bounty/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c
+
 # Bitcoin Next Friday: One Number, One Reason
 
 Entry for the make.fun bounty "Bitcoin Next Friday: One Number, One Reason".
